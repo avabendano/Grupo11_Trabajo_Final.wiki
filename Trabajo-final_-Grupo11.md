@@ -12,6 +12,7 @@ Este proyecto tiene como finalidad aplicar técnicas de análisis de datos utili
 - **PyGWalker**: interfaz gráfica que permite analizar datasets de forma visual como si fuera una herramienta tipo Tableau.
 
 **3. Descripción del dataset usado**
+
 **Dataset 1: `ventas_tecnologia_10000.csv`**
 Contiene 10,000 registros de ventas. Columnas:
 - `producto`, `fecha_venta`, `cantidad`, `precio_unitario`, `canal_venta`, `cliente_id`, `ciudad`.
