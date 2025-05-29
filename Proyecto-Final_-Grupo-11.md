@@ -22,7 +22,7 @@ simulando una fuente de datos de un sistema de ventas de una empresa.
 
 **Dataset 2: `entregas_tecnologia_10000.db` (tabla: `entregas`)**
 Contiene registros de entregas. Columnas:
-- `producto`, `fecha_entrega`, `cantidad_entregada`, `bodega_origen`, `ciudad_entrega`, `tipo_transporte`.
+- `producto`, `fecha_entrega`, `cantidad_entregada`, `bodega_origen`, `ciudad_entrega`, `tipo_transporte`
 representando datos relacionados con la distribución de los productos.
 
 Ambos datasets fueron fusionados utilizando las columnas `producto` y `ciudad`.
