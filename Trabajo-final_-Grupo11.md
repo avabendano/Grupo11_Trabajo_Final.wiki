@@ -1,3 +1,5 @@
+**Análisis Entrega Ventas**
+
 **1. Introducción**
 
 Este proyecto tiene como finalidad aplicar técnicas de análisis de datos utilizando la plataforma **JupyterLab**, procesando información de ventas y entregas de productos tecnológicos. El análisis se realiza integrando dos fuentes distintas: un archivo CSV con los datos de ventas y una base de datos SQLite con los datos de entregas. El objetivo es evaluar el cumplimiento logístico, el desempeño comercial y encontrar patrones de comportamiento relevantes.
@@ -43,6 +45,7 @@ Ambos datasets fueron fusionados utilizando las columnas `producto` y `ciudad`.
 Esta gráfica indica la diferencia entre las unidades de productos vendidos y las unidades entregadas, permite indentificar por producto si se entregaron menos o más o la misma cantidad que la vendida.
   - **Diferencia total de entregas por producto**
 Este gráfico compara para cada ciudad la cantidad total de productos vendidos con la cantidad entregada. 
+
 - **Bokeh**:
   - **Ingresos totales por ciudad (barras verticales)**
 Este gráfico nos indica los ingresos totales generados en cada ciudad, representando visualmente el ingreso que se optuvo por ciudad, permitiendo indetificar que ciudades generan mayor o menor ingresos.
@@ -50,6 +53,7 @@ Este gráfico nos indica los ingresos totales generados en cada ciudad, represen
 Este gráfico nos indica los productos ordenados de mayor a menor según el ingreso total generado po cada uno, permitiendo indentificar cúales productos han sido más rentables.
   - **Distribución de entregas por tipo de transporte (gráfico donut)**
 Este gráfico nos indica la entregas realizadas según el tipo de transporte aéreo o terrestre, cada segmento representa un medio de transporte.
+
 - **PyGWalker**:
   - Dashboard interactivo habilitado para exploración de datos sin código.
 
