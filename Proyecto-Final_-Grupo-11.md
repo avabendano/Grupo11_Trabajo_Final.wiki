@@ -17,13 +17,13 @@ Este proyecto tiene como finalidad aplicar técnicas de análisis de datos utili
 
 **Dataset 1: `ventas_tecnologia_10000.csv`**
 Contiene 10,000 registros de ventas. Columnas:
-- `producto`, `fecha_venta`, `cantidad`, `precio_unitario`, `canal_venta`, `cliente_id`, `ciudad`.
-Este dataset contiene 10,000 registros de ventas de productos tecnológicos, con atributos como producto, fecha de venta, cantidad, precio unitario, canal de ventas , identificación del cliente, simulando una fuente de datos de un sistema de ventas de una empresa.
+- `producto`, `fecha_venta`, `cantidad`, `precio_unitario`, `canal_venta`, `cliente_id`, `ciudad`
+simulando una fuente de datos de un sistema de ventas de una empresa.
 
 **Dataset 2: `entregas_tecnologia_10000.db` (tabla: `entregas`)**
 Contiene registros de entregas. Columnas:
 - `producto`, `fecha_entrega`, `cantidad_entregada`, `bodega_origen`, `ciudad_entrega`, `tipo_transporte`.
-Este dataset contiene 10,000 registros de entregas de productos tecnológicos,con atributos como producto, fecha de entrega, cantidad entregada, ciudad de entrega y tipo de transporte, representando datos relacionados con la distribución de los productos.
+representando datos relacionados con la distribución de los productos.
 
 Ambos datasets fueron fusionados utilizando las columnas `producto` y `ciudad`.
 
