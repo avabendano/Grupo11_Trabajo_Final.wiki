@@ -19,6 +19,9 @@ Este proyecto tiene como finalidad aplicar técnicas de análisis de datos utili
 Contiene 10,000 registros de ventas. Columnas:
 - `producto`, `fecha_venta`, `cantidad`, `precio_unitario`, `canal_venta`, `cliente_id`, `ciudad`
 simulando una fuente de datos de un sistema de ventas de una empresa.
+<img width="673" alt="Captura de pantalla 2025-05-29 a la(s) 7 47 49 p  m" src="https://github.com/user-attachments/assets/5551437d-a3e2-4e4a-b49d-b8f97792055a" />
+
+
 
 **Dataset 2: `entregas_tecnologia_10000.db` (tabla: `entregas`)**
 Contiene registros de entregas. Columnas:
@@ -49,7 +52,7 @@ Este gráfico compara para cada ciudad la cantidad total de productos vendidos c
 
 - **Bokeh**:
   - **Ingresos totales por ciudad (barras verticales)**
-Este gráfico nos indica los ingresos totales generados en cada ciudad, representando visualmente el ingreso que se optuvo por ciudad, permitiendo indetificar que ciudades generan mayor o menor ingresos.
+Este gráfico nos indica los ingresos totales generados en cada ciudad, representando visualmente el ingreso que se optuvo por ciudad, permitiendo identificar qué ciudades generan mayor o menor ingresos.
   - **Ingreso total por producto (barras horizontales)**
 Este gráfico nos indica los productos ordenados de mayor a menor según el ingreso total generado po cada uno, permitiendo indentificar cúales productos han sido más rentables.
   - **Distribución de entregas por tipo de transporte (gráfico donut)**
