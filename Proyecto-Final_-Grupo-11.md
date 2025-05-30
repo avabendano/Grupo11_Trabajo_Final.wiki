@@ -17,16 +17,15 @@ Este proyecto tiene como finalidad aplicar técnicas de análisis de datos utili
 
 Para el desarrollo del presente proyecto, se generaron dos datasets sintéticos con el fin de simular información realista relacionada con la comercialización y distribución de productos tecnológicos.
 
-**Dataset 1: `ventas_tecnologia_10000.csv`**
-Se creó un dataset denominado ventas_tecnologia_10000.csv con 10,000 registros de ventas simuladas.Columnas:
+**Dataset 1:**
+Se creó un dataset denominado `ventas_tecnologia_10000.csv` registros de ventas simuladas. que tiene las siguiente columnas:
 - `producto`, `fecha_venta`, `cantidad`, `precio_unitario`, `canal_venta`, `cliente_id`, `ciudad`
 Los datos se almacenaron en un archivo CSV utilizando la librería pandas para su posterior análisis.
 
 <img width="1021" alt="Captura de pantalla 2025-05-29 a la(s) 8 02 50 p  m" src="https://github.com/user-attachments/assets/9beadb84-c7a2-4bcf-b13a-3c92fd94dd9c" />
 
-**Dataset 2: `entregas_tecnologia_10000.db` (tabla: `entregas`)**
-Se creó un segundo dataset, almacenado en una base de datos SQLite con el nombre entregas_tecnologia_10000.db, que simula 10,000 registros de entregas de productos. Este dataset 
-Contiene registros de entregas. Columnas:
+**Dataset 2:**
+Se creó un segundo dataset, almacenado en una base de datos SQLite con el nombre `entregas_tecnologia_10000.db` (tabla: `entregas`), que simula 10,000 registros de entregas de productos. Este dataset contiene las siguientes columnas:
 - `producto`, `fecha_entrega`, `cantidad_entregada`, `bodega_origen`, `ciudad_entrega`, `tipo_transporte`
 
 <img width="1010" alt="Captura de pantalla 2025-05-29 a la(s) 8 05 11 p  m" src="https://github.com/user-attachments/assets/d6dca6f3-184b-487b-ac2f-12539501d88e" />
